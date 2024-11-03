@@ -1,1 +1,2 @@
-Welcome to the NunitSpecFlow wiki!
+Welcome to the Hybrid Test Automation Framework wiki!
+
